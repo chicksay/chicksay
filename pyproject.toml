@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chicksay"
+version = "0.1.0"
+description = "Like cowsay, but it's a chick."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+chicksay = "chicksay:main"
+
+[tool.setuptools]
+py-modules = ["chicksay"]
