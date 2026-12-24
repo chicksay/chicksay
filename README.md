@@ -1,3 +1,15 @@
+```
+$ chicksay "hi, I'm Eric. I work on AI and policy."
+ ________________________________________
+< hi, I'm Eric. I work on AI and policy. >
+ ----------------------------------------
+    \
+     \   ,
+       >(o)
+        (_))
+         ^^
+```
+
 # chicksay
 
 Like [cowsay](https://en.wikipedia.org/wiki/Cowsay), but it's a chick.
